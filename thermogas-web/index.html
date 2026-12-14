@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THERMOGAS plus – kúrenie Košice</title>
+<meta name="claude:search" content="Firemný web vykurovacej firmy THERMOGAS plus z Košíc: kotly, ústredné kúrenie, infražiariče pre haly, solár a tepelné čerpadlá. Tmavý úvod s animovaným termovíznym obrazom radiátora, živý stav otváracích hodín, kalkulačky úspory a výkonu, filtrovateľné referencie a viacstupňový formulár dopytu.">
+<meta name="description" content="THERMOGAS plus s.r.o. – návrh, dodávka, montáž, revízie a servis vykurovania pre rodinné domy, haly a priemysel. Košice, od roku 1999, ISO 9001.">
+<meta name="theme-color" content="#0c1119">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ IKONY (SVG sprite) ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="g-flame" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#ff3d1f"/><stop offset=".55" stop-color="#ff7a1a"/><stop offset="1" stop-color="#ffc94a"/>
+    </linearGradient>
+    <linearGradient id="g-core" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#1f5bff"/><stop offset="1" stop-color="#6fb3ff"/>
+    </linearGradient>
+  </defs>
+  <symbol id="mark" viewBox="0 0 48 48">
+    <path fill="url(#g-flame)" d="M25.5 3c1.2 7.6 11.5 12.4 11.5 24.3C37 35 31.2 41 24 41s-13-6-13-13.4c0-6.2 3.6-10 6.3-13.4.4 4.3 2.2 6.6 4.4 7.2C20.4 15 22.6 8.6 25.5 3z"/>
+    <path fill="url(#g-core)" d="M24 24.5c2.6 3 6 5.3 6 9.4a6 6 0 0 1-12 0c0-3.4 2.6-5.8 6-9.4z"/>
+  </symbol>
+  <symbol id="i-radiator" viewBox="0 0 24 24"><path d="M4 6v12M8 5v14M12 5v14M16 5v14M20 6v12M2 9h20M2 15h20"/></symbol>
+  <symbol id="i-boiler" viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="16" rx="2"/><path d="M9 21.5v-3M15 21.5v-3M9 7h6"/><circle cx="12" cy="12.5" r="2.5"/></symbol>
+  <symbol id="i-floor" viewBox="0 0 24 24"><path d="M3 20h18M5 16c0-2 2.5-2 2.5-4S5 10 5 8M11 16c0-2 2.5-2 2.5-4S11 10 11 8M17 16c0-2 2.5-2 2.5-4S17 10 17 8"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-pump" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9.5" cy="12" r="3.5"/><path d="M9.5 8.5v7M6 12h7M16 9h2M16 12h2M16 15h2"/></symbol>
+  <symbol id="i-pipe" viewBox="0 0 24 24"><path d="M2 8h8a3 3 0 0 1 3 3v11M2 13h6a1 1 0 0 1 1 1v8M17 2v6M14 8h6"/></symbol>
+  <symbol id="i-infra" viewBox="0 0 24 24"><path d="M3 5h18l-2 4H5z"/><path d="M7 13c-1 1.5 1 2.5 0 4M12 13c-1 1.5 1 2.5 0 4M17 13c-1 1.5 1 2.5 0 4"/></symbol>
+  <symbol id="i-factory" viewBox="0 0 24 24"><path d="M3 21V10l5 3V10l5 3V6h3l1-3h2l1 3v15z"/><path d="M7 17h2M12 17h2"/></symbol>
+  <symbol id="i-audit" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v10H3z"/><circle cx="12" cy="14" r="3"/><path d="M14.2 16.2l2.3 2.3"/></symbol>
+  <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2v20M4 7l16 10M20 7L4 17M9 3.5l3 2 3-2M9 20.5l3-2 3 2"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0 5 5L22 14l-8 8-2.5-2.5a4 4 0 0 0-5-5L4 12l8-8z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.2-8 9-4.6-.8-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10M10 20v-6h4v6"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2M11 21v-3h2v3"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M12.5 2c.6 4 5.5 6 5.5 12a6 6 0 0 1-12 0c0-3 1.7-5 3-6.6.2 2.2 1.1 3.3 2.2 3.6-.6-3.4.3-6.6 1.3-9z"/></symbol>
+</svg>
+
+<!-- ============ SPLASH ============ -->
+<div class="splash" id="splash" aria-hidden="true">
+  <div class="splash-in">
+    <svg class="splash-mark"><use href="#mark"/></svg>
+    <div class="splash-word"><b>THERMOGAS</b><i>plus</i></div>
+    <div class="splash-bar"><span></span></div>
+    <div class="splash-since">Teplo od roku 1999</div>
+  </div>
+</div>
+
+<div class="progress" id="progress"></div>
+
+<!-- ============ HLAVIČKA ============ -->
+<header class="hdr" id="hdr">
+  <div class="hdr-in">
+    <a class="logo" href="#top" aria-label="THERMOGAS plus – úvod">
+      <svg><use href="#mark"/></svg><span><b>THERMOGAS</b><i>plus</i></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Hlavná navigácia">
+      <a href="#sluzby">Služby</a>
+      <a href="#nastroje">Kalkulačky</a>
+      <a href="#realizacie">Realizácie</a>
+      <a href="#o-nas">O nás</a>
+      <a href="#kontakt">Kontakt</a>
+      <a class="nav-cta-m btn btn-flame" href="#dopyt">Nezáväzný dopyt</a>
+    </nav>
+    <div class="hdr-side">
+      <span class="status" data-status><i></i><span>Načítavam…</span></span>
+      <a class="hdr-tel" href="tel:+421948267442"><svg><use href="#i-phone"/></svg>0948 267 442</a>
+      <a class="btn btn-flame hdr-cta" href="#dopyt">Nezáväzný dopyt</a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <img class="hero-photo" id="heroPhoto" alt="" hidden>
+  <canvas class="hero-thermal" id="thermal" aria-hidden="true"></canvas>
+  <div class="hero-shade"></div>
+  <div class="hud" id="hud" aria-hidden="true">
+    <div class="hud-x"><span></span><span></span></div>
+    <div class="hud-t" id="hudT">21,4 °C</div>
+  </div>
+  <div class="hero-scale" aria-hidden="true"><span>14 °C</span><i></i><span>72 °C</span></div>
+
+  <div class="hero-in">
+    <a class="season" id="season" href="#kontakt">
+      <span class="season-dot"></span><span id="seasonText">Vykurovacia sezóna</span><svg><use href="#i-arrow"/></svg>
+    </a>
+    <h1>Teplo, na ktoré sa<br>dá spoľahnúť.<br><span class="h1-y">Už <span data-years>27</span> rokov.</span></h1>
+    <p class="lead">Navrhneme, dodáme a namontujeme vykurovanie pre rodinný dom, bytový dom aj výrobnú halu. Revízie a servis robíme tiež my – celé od jednej košickej firmy.</p>
+    <div class="hero-cta">
+      <a class="btn btn-flame btn-lg" href="#dopyt">Chcem cenovú ponuku <svg><use href="#i-arrow"/></svg></a>
+      <a class="btn btn-ghost btn-lg" href="#nastroje">Vypočítať úsporu</a>
+    </div>
+    <ul class="hero-trust">
+      <li><svg><use href="#i-shield"/></svg>Certifikát ISO 9001</li>
+      <li><svg><use href="#i-check"/></svg>Na trhu od roku 1999</li>
+      <li><svg><use href="#i-check"/></svg>Viessmann · Vaillant · NIBE a ďalší</li>
+    </ul>
+  </div>
+  <a class="hero-down" href="#dovera" aria-label="Posunúť nižšie"><span></span></a>
+</section>
+
+<!-- ============ DÔVERA / ČÍSLA ============ -->
+<section class="trust" id="dovera">
+  <div class="wrap">
+    <div class="trust-grid">
+      <div class="stat" data-r>
+        <div class="stat-n"><span data-count data-years>27</span></div>
+        <div class="stat-l">rokov na trhu<small>firma založená 16. 11. 1999 v Košiciach</small></div>
+      </div>
+      <div class="stat" data-r>
+        <div class="stat-n"><span data-count="5">5</span><em> MW+</em></div>
+        <div class="stat-l">výkonu iba v 9 vybraných zákazkách<small>kotolne, infražiariče, chladenie</small></div>
+      </div>
+      <div class="stat" data-r>
+        <div class="stat-n"><span data-count="1574">1 574</span><em> kW</em></div>
+        <div class="stat-l">najväčšia zákazka v referenciách<small>kompresorová stanica, areál SPP</small></div>
+      </div>
+      <div class="stat" data-r>
+        <div class="stat-n">ISO<em> 9001</em></div>
+        <div class="stat-l">certifikovaný systém kvality<small>overené procesy od návrhu po servis</small></div>
+      </div>
+    </div>
+    <div class="days" data-r>
+      <svg><use href="#i-clock"/></svg>
+      <span>Dnes je to presne <b id="daysOn">9 885</b> dní, čo pre zákazníkov zabezpečujeme teplo.</span>
+    </div>
+  </div>
+  <div class="marquee" aria-label="Vybraní zákazníci">
+    <div class="marquee-t" id="clients"></div>
+  </div>
+</section>
+
+<!-- ============ SLUŽBY ============ -->
+<section class="sec" id="sluzby">
+  <div class="wrap">
+    <div class="sec-head" data-r>
+      <h2>Čo pre vás urobíme</h2>
+      <p>Od výpočtu cez dodávku a montáž až po revízie a ročný servis. Vyberte si, pre koho kúrenie riešite.</p>
+    </div>
+    <div class="seg" role="tablist" aria-label="Typ zákazníka" data-r>
+      <button role="tab" aria-selected="true" data-aud="home">Domácnosti</button>
+      <button role="tab" aria-selected="false" data-aud="biz">Firmy a priemysel</button>
+      <span class="seg-pill"></span>
+    </div>
+    <div class="svc-grid" id="svcGrid"></div>
+  </div>
+</section>
+
+<!-- ============ POSTUP ============ -->
+<section class="sec sec-mist" id="postup">
+  <div class="wrap">
+    <div class="sec-head" data-r>
+      <h2>Ako prebieha zákazka</h2>
+      <p>Jedna firma, jeden kontakt, jasný postup. Nemusíte koordinovať projektanta, dodávateľa ani montážnikov.</p>
+    </div>
+    <ol class="steps" id="steps">
+      <li data-r><span class="st-n">1</span><h3>Obhliadka</h3><p>Prídeme, pozrieme objekt a vypočujeme si, čo potrebujete.</p></li>
+      <li data-r><span class="st-n">2</span><h3>Návrh a výpočty</h3><p>Tepelné straty, hydraulika kotolne, výber vhodnej techniky.</p></li>
+      <li data-r><span class="st-n">3</span><h3>Dodávka</h3><p>Overené značky – Viessmann, Vaillant, NIBE, Herz a ďalšie.</p></li>
+      <li data-r><span class="st-n">4</span><h3>Montáž</h3><p>Vlastné tímy, čistá práca, dodržané termíny.</p></li>
+      <li data-r><span class="st-n">5</span><h3>Revízie</h3><p>Skúšky, revízie a odovzdanie s kompletnou dokumentáciou.</p></li>
+      <li data-r><span class="st-n">6</span><h3>Servis</h3><p>Pravidelný servis, aby systém roky fungoval úsporne.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ NÁSTROJE / KALKULAČKY ============ -->
+<section class="sec tools" id="nastroje">
+  <div class="wrap">
+    <div class="sec-head" data-r>
+      <h2>Spočítajte si to sami</h2>
+      <p>Tri rýchle nástroje. Výsledky sú orientačné – presné čísla vám dáme po obhliadke.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Kalkulačky" data-r>
+      <button role="tab" aria-selected="true" data-tab="t-boiler"><svg><use href="#i-boiler"/></svg>Úspora pri výmene kotla</button>
+      <button role="tab" aria-selected="false" data-tab="t-hall"><svg><use href="#i-infra"/></svg>Výkon pre halu</button>
+      <button role="tab" aria-selected="false" data-tab="t-service"><svg><use href="#i-cal"/></svg>Kedy na servis</button>
+    </div>
+
+    <div class="tool" id="t-boiler" role="tabpanel">
+      <form class="tool-in" onsubmit="return false">
+        <label class="fld">
+          <span>Koľko ročne zaplatíte za plyn na kúrenie a vodu?</span>
+          <div class="range"><input type="range" id="bCost" min="300" max="6000" step="50" value="1400"><output id="bCostO">1 400 €</output></div>
+        </label>
+        <label class="fld">
+          <span>Aký kotol máte dnes?</span>
+          <select id="bOld">
+            <option value="0.75">Starý atmosférický (zväčša pred rokom 2000)</option>
+            <option value="0.84" selected>Turbo, nekondenzačný (cca 2000 – 2015)</option>
+            <option value="0.90">Novší nekondenzačný s dobrou reguláciou</option>
+          </select>
+        </label>
+        <label class="fld">
+          <span>Cena plynu vrátane distribúcie (€/kWh)</span>
+          <input type="number" id="bPrice" min="0.02" max="0.3" step="0.005" value="0.065" inputmode="decimal">
+        </label>
+        <p class="note">Počítame s účinnosťou nového kondenzačného kotla 97 % a s emisiou 0,2 kg CO₂ na kWh zemného plynu.</p>
+      </form>
+      <div class="result">
+        <div class="res-l">Odhadovaná ročná úspora</div>
+        <div class="res-big"><span id="bSave">0</span> €</div>
+        <div class="res-meter"><i id="bBar"></i></div>
+        <dl class="res-dl">
+          <div><dt>Úspora</dt><dd id="bPct">0 %</dd></div>
+          <div><dt>Za 10 rokov</dt><dd id="b10">0 €</dd></div>
+          <div><dt>Menej CO₂ ročne</dt><dd id="bCo2">0 kg</dd></div>
+        </dl>
+        <a class="btn btn-flame" href="#dopyt" data-prefill="Výmena kotla">Chcem ponuku na nový kotol <svg><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+
+    <div class="tool" id="t-hall" role="tabpanel" hidden>
+      <form class="tool-in" onsubmit="return false">
+        <div class="fld-row">
+          <label class="fld"><span>Dĺžka (m)</span><input type="number" id="hL" value="60" min="5" max="500" inputmode="decimal"></label>
+          <label class="fld"><span>Šírka (m)</span><input type="number" id="hW" value="24" min="5" max="300" inputmode="decimal"></label>
+          <label class="fld"><span>Výška (m)</span><input type="number" id="hH" value="8" min="2.5" max="40" inputmode="decimal"></label>
+        </div>
+        <div class="fld"><span>Zateplenie haly</span>
+          <div class="chips" id="hIns">
+            <button type="button" data-v="0.35">Dobré</button>
+            <button type="button" data-v="0.6" class="on">Priemerné</button>
+            <button type="button" data-v="0.9">Slabé / staršia hala</button>
+          </div>
+        </div>
+        <div class="fld"><span>Požadovaná teplota vnútri</span>
+          <div class="chips" id="hT">
+            <button type="button" data-v="12">12 °C sklad</button>
+            <button type="button" data-v="15" class="on">15 °C dielňa</button>
+            <button type="button" data-v="18">18 °C výroba</button>
+          </div>
+        </div>
+        <p class="note">Rátame s vonkajšou výpočtovou teplotou pre Košice −13 °C a so zjednodušenými tepelnými stratami na m³. Sálavé vykurovanie ohrieva ľudí a podlahu, nie vzduch pod strechou, preto počítame s ~25 % nižším výkonom.</p>
+      </form>
+      <div class="result">
+        <div class="res-l">Infražiariče – orientačný výkon</div>
+        <div class="res-big"><span id="hIR">0</span> kW</div>
+        <dl class="res-dl">
+          <div><dt>Objem haly</dt><dd id="hVol">0 m³</dd></div>
+          <div><dt>Teplovzdušne</dt><dd id="hAir">0 kW</dd></div>
+          <div><dt>Žiariče GH (do 36,4 kW)</dt><dd id="hPcs">0 ks</dd></div>
+        </dl>
+        <a class="btn btn-flame" href="#dopyt" data-prefill="Vykurovanie haly">Navrhnúť vykurovanie haly <svg><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+
+    <div class="tool" id="t-service" role="tabpanel" hidden>
+      <form class="tool-in" onsubmit="return false">
+        <label class="fld"><span>Kedy bol váš kotol naposledy v servise?</span><input type="date" id="sLast"></label>
+        <p class="note">Výrobcovia plynových kotlov odporúčajú servisnú prehliadku raz ročne – ideálne pred začiatkom vykurovacej sezóny. Pravidelný servis udržiava účinnosť a predlžuje životnosť kotla.</p>
+      </form>
+      <div class="result">
+        <div class="res-l">Ďalší servis odporúčame</div>
+        <div class="res-big res-date" id="sNext">—</div>
+        <div class="svc-state" id="sState"></div>
+        <div class="res-actions">
+          <a class="btn btn-ghost-d" id="sCal" href="#" target="_blank" rel="noopener"><svg><use href="#i-cal"/></svg>Pridať do kalendára</a>
+          <a class="btn btn-flame" href="#dopyt" data-prefill="Servis / porucha">Objednať servis <svg><use href="#i-arrow"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REALIZÁCIE ============ -->
+<section class="sec sec-ink" id="realizacie">
+  <div class="wrap">
+    <div class="sec-head" data-r>
+      <h2>Od rodinných domov po zákazky na 1,5 MW</h2>
+      <p>Výber zákaziek, na ktoré sme hrdí. Kliknite na projekt pre detail.</p>
+    </div>
+    <div class="filters" id="refFilters" data-r></div>
+    <div class="ref-grid" id="refGrid"></div>
+    <button type="button" class="btn ref-all" id="refAll" hidden></button>
+  </div>
+</section>
+
+<!-- ============ ZNAČKY ============ -->
+<section class="sec" id="znacky">
+  <div class="wrap">
+    <div class="sec-head" data-r>
+      <h2>Montujeme značky, ktoré vydržia</h2>
+      <p>Pracujeme s výrobcami, ktorých techniku poznáme do detailu – a vieme ju aj servisovať.</p>
+    </div>
+    <div class="brands" id="brands"></div>
+  </div>
+</section>
+
+<!-- ============ O NÁS ============ -->
+<section class="sec sec-mist" id="o-nas">
+  <div class="wrap about">
+    <div class="about-txt" data-r>
+      <h2>Košická firma, ktorá zvládne rodinný dom aj objekt na 22 000 m²</h2>
+      <p>THERMOGAS plus vznikol v novembri 1999 v Košiciach. Odvtedy sme kúrenie navrhovali a montovali pre rodinné domy, bytové domy, Ústavný súd SR, obchodné centrum Hornbach aj výrobné areály medzinárodných firiem.</p>
+      <p>Robíme kompletnú dodávku: návrh, dodávku techniky, montáž, revízie aj rekonštrukcie. Kvalitu máme podloženú certifikátom ISO 9001.</p>
+      <ul class="ticks">
+        <li><svg><use href="#i-check"/></svg>Jedna zodpovedná firma od výpočtu po servis</li>
+        <li><svg><use href="#i-check"/></svg>Skúsenosti s veľkými kotolňami aj malými domami</li>
+        <li><svg><use href="#i-check"/></svg>Kúrenie, plyn, voda, kanalizácia aj elektroinštalácie</li>
+      </ul>
+    </div>
+    <div class="about-card" data-r>
+      <div class="iso">
+        <svg class="iso-seal" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56"/><circle cx="60" cy="60" r="46"/><text x="60" y="58" text-anchor="middle">ISO</text><text x="60" y="80" text-anchor="middle" class="s">9001</text></svg>
+        <div><b>Certifikovaný systém manažérstva kvality</b><span>Procesy návrhu, montáže aj servisu podľa normy ISO 9001.</span></div>
+      </div>
+      <div class="timeline">
+        <div><b>1999</b><span>Založenie firmy v Košiciach</span></div>
+        <div><b>ISO 9001</b><span>Certifikácia systému kvality</span></div>
+        <div><b>1 574 kW</b><span>Kompresorová stanica v areáli SPP</span></div>
+        <div><b><span data-year>2026</span></b><span><span data-years>27</span> rokov skúseností s teplom</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec" id="faq">
+  <div class="wrap faq-wrap">
+    <div class="sec-head" data-r><h2>Časté otázky</h2><p>Nenašli ste odpoveď? Zavolajte na <a href="tel:+421948267442">0948 267 442</a>.</p></div>
+    <div class="faq" id="faqList"></div>
+  </div>
+</section>
+
+<!-- ============ KONTAKT + DOPYT ============ -->
+<section class="sec sec-ink contact" id="kontakt">
+  <div class="wrap contact-grid">
+    <div class="c-info" data-r>
+      <h2>Poďme sa porozprávať o vašom teple</h2>
+      <div class="c-status" data-status-big><i></i><div><b>Načítavam…</b><span></span></div></div>
+      <a class="c-line" href="tel:+421948267442"><svg><use href="#i-phone"/></svg><div><small>Telefón</small>+421 948 267 442</div></a>
+      <a class="c-line" href="mailto:thermogas@thermogas.sk"><svg><use href="#i-mail"/></svg><div><small>E-mail</small>thermogas@thermogas.sk</div></a>
+      <a class="c-line" href="https://www.google.com/maps/search/?api=1&query=Thermogas+Plus+Textiln%C3%A1+6+Ko%C5%A1ice" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg><div><small>Adresa · otvoriť mapu</small>Textilná 6, 040 12 Košice</div></a>
+      <table class="hours" id="hours" aria-label="Otváracie hodiny"></table>
+    </div>
+
+    <div class="wizard" id="dopyt" data-r>
+      <div class="wz-head">
+        <h3>Nezáväzný dopyt</h3>
+        <div class="wz-steps"><i class="on"></i><i></i><i></i><i></i></div>
+      </div>
+      <form id="wz" novalidate>
+        <fieldset class="wz-p on" data-step="1">
+          <legend>Čo potrebujete vyriešiť?</legend>
+          <div class="opt-grid" data-name="need"></div>
+        </fieldset>
+        <fieldset class="wz-p" data-step="2">
+          <legend>O aký objekt ide?</legend>
+          <div class="opt-grid" data-name="obj"></div>
+          <div class="fld-row">
+            <label class="fld"><span>Obec / mesto</span><input name="city" autocomplete="address-level2" placeholder="napr. Košice"></label>
+            <label class="fld"><span>Približná plocha (m²)</span><input name="area" inputmode="numeric" placeholder="napr. 140"></label>
+          </div>
+        </fieldset>
+        <fieldset class="wz-p" data-step="3">
+          <legend>Kam vám máme odpovedať?</legend>
+          <label class="fld"><span>Meno a priezvisko *</span><input name="name" required autocomplete="name"></label>
+          <div class="fld-row">
+            <label class="fld"><span>Telefón *</span><input name="phone" required type="tel" autocomplete="tel" placeholder="09xx xxx xxx"></label>
+            <label class="fld"><span>E-mail</span><input name="email" type="email" autocomplete="email"></label>
+          </div>
+          <label class="fld"><span>Poznámka</span><textarea name="note" rows="3" placeholder="Čokoľvek, čo nám pomôže – typ kotla, termín, …"></textarea></label>
+          <label class="gdpr"><input type="checkbox" name="gdpr" required><span>Súhlasím so spracovaním osobných údajov na účel odpovede na dopyt.</span></label>
+        </fieldset>
+        <div class="wz-p wz-done" data-step="4">
+          <div class="done-ic"><svg><use href="#i-check"/></svg></div>
+          <h4>Ďakujeme, dopyt je pripravený</h4>
+          <p id="wzWhen"></p>
+          <pre id="wzSum"></pre>
+          <div class="res-actions">
+            <a class="btn btn-flame" id="wzMail" href="#">Odoslať e-mailom</a>
+            <button type="button" class="btn btn-ghost" id="wzCopy">Kopírovať text</button>
+          </div>
+        </div>
+        <p class="wz-err" id="wzErr" role="alert"></p>
+        <div class="wz-nav">
+          <button type="button" class="btn btn-ghost" id="wzBack" hidden>Späť</button>
+          <button type="submit" class="btn btn-flame" id="wzNext">Pokračovať <svg><use href="#i-arrow"/></svg></button>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ PÄTIČKA ============ -->
+<footer class="ftr">
+  <div class="wrap ftr-in">
+    <div>
+      <a class="logo logo-l" href="#top"><svg><use href="#mark"/></svg><span><b>THERMOGAS</b><i>plus</i></span></a>
+      <p>Vykurovanie, plyn a voda pre domácnosti, firmy a priemysel. Košice, od roku 1999.</p>
+    </div>
+    <div>
+      <h4>Kontakt</h4>
+      <p>Textilná 6, 040 12 Košice<br><a href="tel:+421948267442">+421 948 267 442</a><br><a href="mailto:thermogas@thermogas.sk">thermogas@thermogas.sk</a></p>
+    </div>
+    <div>
+      <h4>Firemné údaje</h4>
+      <p>THERMOGAS plus s.r.o.<br>IČO: 36 194 638 · DIČ: 2020059404<br>IČ DPH: SK2020059404<br>Zapísaná v OR Mestského súdu Košice, oddiel Sro, vložka č. 11261/V</p>
+    </div>
+    <div>
+      <h4>Rýchle odkazy</h4>
+      <p><a href="#sluzby">Služby</a><br><a href="#nastroje">Kalkulačky</a><br><a href="#realizacie">Realizácie</a><br><a href="#dopyt">Nezáväzný dopyt</a></p>
+    </div>
+  </div>
+  <div class="wrap ftr-b">© <span data-year>2026</span> THERMOGAS plus s.r.o. · Všetky práva vyhradené</div>
+</footer>
+
+<!-- Mobilná lišta -->
+<div class="mbar">
+  <a href="tel:+421948267442"><svg><use href="#i-phone"/></svg>Zavolať</a>
+  <a href="#dopyt" class="mbar-cta">Nezáväzný dopyt</a>
+</div>
+
+<!-- Detail realizácie -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-bg" data-close></div>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="modal-x" data-close aria-label="Zavrieť"><svg><use href="#i-close"/></svg></button>
+    <div class="modal-img" id="mImg"></div>
+    <div class="modal-body">
+      <span class="tag" id="mCat"></span>
+      <h3 id="mTitle"></h3>
+      <p class="m-place" id="mPlace"></p>
+      <p id="mDesc"></p>
+      <a class="btn btn-flame" href="#dopyt" data-close>Riešite niečo podobné? Napíšte nám <svg><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
